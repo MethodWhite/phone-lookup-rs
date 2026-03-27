@@ -1,0 +1,20 @@
+# Rust
+/target
+**/*.rs.bk
+
+# Database files (should not be committed)
+phone_db.json
+encrypted_data.bin
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sample data
+sample_numbers.csv
